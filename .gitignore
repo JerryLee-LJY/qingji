@@ -1,0 +1,40 @@
+# Gradle / Android 构建产物
+.gradle/
+build/
+app/build/
+.kotlin/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# IDE 配置
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# 本机配置与签名密钥（绝对不要上传）
+local.properties
+*.keystore
+*.jks
+*.p12
+*.pem
+keystore.properties
+store.properties
+.env
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 本地辅助工具和安装包（不要提交进 Git）
+.setup/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# 发布用的 APK：请通过 GitHub Releases 页面单独上传
+release/*.apk

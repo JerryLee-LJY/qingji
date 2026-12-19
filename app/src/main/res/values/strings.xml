@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">轻记</string>
+    <string name="widget_label">轻记小组件</string>
+    <string name="widget_new">新建备忘录</string>
+    <string name="widget_refresh">刷新</string>
+    <string name="widget_complete">标记完成</string>
+    <string name="widget_header">待办</string>
+    <string name="widget_empty">暂无待办，点右上角 + 新建</string>
+    <string name="countdown_widget_label">倒计时小组件</string>
+    <string name="countdown_widget_description">显示离目标日期还剩多少天</string>
+    <string name="countdown_header">倒计时</string>
+    <string name="countdown_edit">修改倒计时</string>
+    <string name="countdown_prefix_default">离春节还剩</string>
+    <string name="countdown_number_default">30</string>
+    <string name="countdown_unit_default">天</string>
+    <string name="countdown_date_default">2027年2月6日</string>
+    <string name="countdown_empty">点右上角笔按钮添加倒计时</string>
+</resources>

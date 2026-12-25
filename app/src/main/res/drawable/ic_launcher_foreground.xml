@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- white note card -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,24H72A8,8 0 0 1 80,32V74A8,8 0 0 1 72,82H36A8,8 0 0 1 28,74V32A8,8 0 0 1 36,24Z" />
+    <!-- coral bookmark ribbon -->
+    <path
+        android:fillColor="#FF688A"
+        android:pathData="M64,20H72A2,2 0 0 1 74,22V42L69,38.5L64,42Z" />
+    <!-- title bar -->
+    <path
+        android:fillColor="#2A2E6E"
+        android:pathData="M38,35H62A2.5,2.5 0 0 1 62,40H38A2.5,2.5 0 0 1 38,35Z" />
+    <!-- task rows -->
+    <path
+        android:fillColor="#FF6B6B"
+        android:pathData="M35,48m-2.6,0a2.6,2.6 0 1,0 5.2,0a2.6,2.6 0 1,0 -5.2,0" />
+    <path
+        android:fillColor="#E1E1F4"
+        android:pathData="M41,46.3H70A1.7,1.7 0 0 1 70,49.7H41A1.7,1.7 0 0 1 41,46.3Z" />
+    <path
+        android:fillColor="#FFB547"
+        android:pathData="M35,57m-2.6,0a2.6,2.6 0 1,0 5.2,0a2.6,2.6 0 1,0 -5.2,0" />
+    <path
+        android:fillColor="#E1E1F4"
+        android:pathData="M41,55.3H70A1.7,1.7 0 0 1 70,58.7H41A1.7,1.7 0 0 1 41,55.3Z" />
+    <path
+        android:fillColor="#4CD964"
+        android:pathData="M35,66m-2.6,0a2.6,2.6 0 1,0 5.2,0a2.6,2.6 0 1,0 -5.2,0" />
+    <path
+        android:fillColor="#E8E8F8"
+        android:pathData="M41,64.3H64A1.7,1.7 0 0 1 64,67.7H41A1.7,1.7 0 0 1 41,64.3Z" />
+</vector>
